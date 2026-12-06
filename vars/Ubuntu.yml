@@ -7,13 +7,16 @@ powershell_libicu_ver:
   xenial: 55
   jammy: 70
   noble: 74
+  resolute: 78
 powershell_libssl_ver:
   xenial: '1.0.0'
   jammy: '3'
   noble: '3t64'
+  resolute: '3t64'
 powershell_libttngust_ver:
   jammy: 1
   noble: '1t64'
+  resolute: '1t64'
 powershell_os_pkgs:
   - libc6
   - libgcc1

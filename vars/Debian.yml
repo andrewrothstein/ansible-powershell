@@ -6,15 +6,21 @@ powershell_libcurl_ver:
 
 powershell_libicu_ver:
   bookworm: 72
+  kali-rolling: 78
+  trixie: 76
   buster: 63
   bullseye: 67
   stretch: 57
 
 powershell_liblttng_ust_ver:
   bookworm: 1
+  kali-rolling: 1t64
+  trixie: 1t64
 
 powershell_libssl_ver:
   bullseye: 1.1
+  kali-rolling: 3t64
+  trixie: 3t64
 
 powershell_os_pkgs:
   - libc6
