@@ -32,6 +32,11 @@
         dest: '{{ powershell_tmp_archive }}'
         mode: '644'
         checksum: '{{ powershell_checksum }}'
+        timeout: 120
+      register: powershell_download
+      until: powershell_download is succeeded
+      retries: 5
+      delay: 15
     - name: Mkdir {{ powershell_install_dir }}
       become: true
       become_user: root
