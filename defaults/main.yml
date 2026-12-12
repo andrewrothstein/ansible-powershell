@@ -1,6 +1,6 @@
 ---
 # defaults file for powershell
-powershell_ver: 7.7.0
+powershell_ver: 7.7.1
 powershell_os_map:
   Linux: linux
   Darwin: osx
@@ -1103,6 +1103,24 @@ powershell_checksums:
     win-x64: sha256:7d871531806eb1646264e4bbabd9f0c30c23355591bc756bb9909448c29ae166
     # https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-x86.zip
     win-x86: sha256:221bad2ba6eff81f2661c8f467eca286f89173b0e0c044c858f18dbbeacb9891
+  # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/hashes.sha256
+  '7.6.11':
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/powershell-7.6.11-linux-musl-x64.tar.gz
+    linux-musl-x64: sha256:7327250d33634acefd802b007a2e05f70b9cde1aace7ffa1d812b31d47dac735
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/powershell-7.6.11-linux-arm32.tar.gz
+    linux-arm32: sha256:a8a1bdf58716004e7208adb9bbdb8fd60e93c3f3e7ca427c7449d8d7b328a5fe
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/powershell-7.6.11-linux-arm64.tar.gz
+    linux-arm64: sha256:92e565d57588b625d3f086b94101bc5b1250cc22d07f50b02b1f7313fee7ebb0
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/powershell-7.6.11-linux-x64.tar.gz
+    linux-x64: sha256:8c0150127a24e1d2058b725d205fde9c64217934f9ff7bb1b5e14ccc68a2d798
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/powershell-7.6.11-osx-x64.tar.gz
+    osx-x64: sha256:8d6eece785c833d39c28460c782dbf144b32036d408da5d9c763dca3b85d2a6c
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/PowerShell-7.6.11-win-arm64.zip
+    win-arm64: sha256:ae726960c8259f5423cae95a2043c45550320077f4f24df5d75affc5f4d1e268
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/PowerShell-7.6.11-win-x64.zip
+    win-x64: sha256:6be9b24d7675e053209e4c7a388f01524d95c8eb083523b45ee40523d91a463a
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.6.11/PowerShell-7.6.11-win-x86.zip
+    win-x86: sha256:f4cc52d8742f0c18e53ab98cbaddbdb1e9eb52b1b482ac6ba9d05ee45b329b58
   # https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/hashes.sha256
   '7.7.0':
     # https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/powershell-7.7.0-linux-musl-x64.tar.gz
@@ -1121,3 +1139,21 @@ powershell_checksums:
     win-x64: sha256:7c74e03b20a75b59715847439d046a6214b1863ee79b187872980f139bb4a05f
     # https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0-win-x86.zip
     win-x86: sha256:1723b1ef5ff7791a77638f05b48168331df84f51c19fbec7a1321fe924f3463b
+  # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/hashes.sha256
+  '7.7.1':
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-linux-musl-x64.tar.gz
+    linux-musl-x64: sha256:988e778e989dd1e78dee7e10915392cf1e29041cc11af848ed215064bd5d0126
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-linux-arm32.tar.gz
+    linux-arm32: sha256:8b529b2bd888905cc25b7cae009dd292c5acc4f2ec7ee8a8a835c95a0cc08e51
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-linux-arm64.tar.gz
+    linux-arm64: sha256:e406d329edfec0a7c14b97acfce69c58365a4c709c8b682f1b4f71c0988d8ea1
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-linux-x64.tar.gz
+    linux-x64: sha256:a65a8c81e51dbc4d4f492c737b0a0c635444107748bfb470b04819932dde79eb
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/powershell-7.7.1-osx-x64.tar.gz
+    osx-x64: sha256:d81d48109194f69b072c2bb518d6adabb5d9b5e7e29df81f1356ab426fb84d90
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-arm64.zip
+    win-arm64: sha256:b0717912547d5ec7c1cf02ab61543fe1034ac6d1e91a4bba96d317cab5b9fe42
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-x64.zip
+    win-x64: sha256:8f4c3878c8da9a5a599c23294fd585ab3c4269a4ec140cf18b7904cdca132a48
+    # https://github.com/PowerShell/PowerShell/releases/download/v7.7.1/PowerShell-7.7.1-win-x86.zip
+    win-x86: sha256:d97b3dec79b63bfb5f6bd31f6ee9cf03d4dd8fa5ad1ee352be4e4b8d8dc48cd7

@@ -73,6 +73,6 @@ dl_ver() {
     dl "$ver" "$lhashes" win x86 zip optional
 }
 
-for v in "${@:-7.7.0}"; do
+for v in "${@:-7.7.1}"; do
     dl_ver "$v"
 done
